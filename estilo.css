@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-image: url("../img/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    animation: fade 1.2s ease;
+}
+
+/* animação suave */
+@keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* header */
+header {
+    background: rgba(0,0,0,0.55);
+    padding: 20px 60px;
+    backdrop-filter: blur(8px);
+}
+
+nav a {
+    color: #dbe3ff;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #7aa2ff;
+}
+
+/* conteúdo */
+main {
+    padding: 80px;
+}
+
+/* home */
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-text {
+    max-width: 520px;
+}
+
+.hero-text h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #cfd8ff;
+    margin-bottom: 30px;
+}
+
+/* botão */
+.btn {
+    padding: 14px 30px;
+    background: linear-gradient(135deg, #6a7cff, #4c5cff);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(106,124,255,0.4);
+}
+
+/* cards */
+.grid {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: rgba(0,0,0,0.65);
+    padding: 40px;
+    border-radius: 16px;
+    backdrop-filter: blur(6px);
+}
+
+/* login / cadastro */
+.box {
+    max-width: 400px;
+    margin: auto;
+    background: rgba(0,0,0,0.65);
+    padding: 40px;
+    border-radius: 16px;
+    backdrop-filter: blur(8px);
+}
+
+.box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.box input {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+}
+
+.box button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #6a7cff, #4c5cff);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* footer */
+footer {
+    background: rgba(0,0,0,0.55);
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+    color: #cfd8ff;
+}
